@@ -4,8 +4,8 @@ Damian - Powerpoint
 
 Jill - Presentation - buzz words - vocab
 
-DJ - Python             \
-                         \
-Taylor - Github/API       >
-                         /
-Noelle - User Interface /
+DJ - Python             
+                         
+Taylor - Github/API       
+                         
+Noelle - User Interface 
